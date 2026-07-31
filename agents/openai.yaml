@@ -1,7 +1,7 @@
 interface:
   display_name: "可灵即梦导演提示词"
-  short_description: "生成可灵和即梦适配的导演级视频提示词"
-  default_prompt: "Use $kling-jimeng-director-prompt to turn my rough video idea into Kling and Jimeng director prompts."
+  short_description: "生成含对白音效的可灵即梦导演级提示词"
+  default_prompt: "Use $kling-jimeng-director-prompt to turn my rough video idea into Kling and Jimeng director prompts with camera motion, dialogue, and sound design."
 
 policy:
   allow_implicit_invocation: true
